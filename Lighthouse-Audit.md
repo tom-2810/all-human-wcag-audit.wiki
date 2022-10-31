@@ -2,13 +2,16 @@
 
 Ik heb gekozen om de website van [Kwantum](https://kwantum.nl/) te testen op Accessibility.
 
+
 # Rapport
+
 
 ## Score
 
 ![Kwantum-accessibility-score](https://user-images.githubusercontent.com/112861614/197744499-b7f9b262-b2a9-45fb-b411-ac6d723a62d0.png)
 
 Accessibility score 57
+
 
 ## Aandachtspunten
 
@@ -20,7 +23,9 @@ Ook zijn de kleine icoontjes onderaan de pagina niet toegankelijk. Deze `<a>` el
 
 Daarnaast is contrast niet goed genoeg aanwezig voor diverse content. In de header staan wat kleine items, zoals garantie en hun bezorgservice. Ook zijn is de praktische informatie niet waarneembaar genoeg. Bepaalde tekst is namelijk te klein en dun. Daarom kan niet iedereen de openingstijden en telefoonnummer lezen. Dit zou opgelost kunnen worden door verschillende letter groottes. Maar een nog simpelere manier is het mogelijk maken om te kunnen inzoomen op de website. Helaas is dit in de `meta` uitgeschakeld door `[user-scalable="no"]` of de `[maximum-scale] is kleiner dan 5.
 
+
 ## Handmatige test
+
 
 ### Start with the keyboard
 
