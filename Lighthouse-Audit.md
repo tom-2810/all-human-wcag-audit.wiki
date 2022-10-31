@@ -1,7 +1,3 @@
-# Website
-
-Ik heb gekozen om de website van [Kwantum](https://kwantum.nl/) te testen op Accessibility.
-
 # Score
 
 ![Kwantum-accessibility-score](https://user-images.githubusercontent.com/112861614/197744499-b7f9b262-b2a9-45fb-b411-ac6d723a62d0.png)
