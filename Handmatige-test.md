@@ -17,6 +17,6 @@ De manier waarop Kwantum heeft gekozen om hun content te tonen, zoals aanbieding
 
 # Interactive elements en headings and landmarks
 
-Aangezien nagenoeg alle content bestaat uit `<picture>`-elementen zie ik geen headings. Wel heb ik een `<header>` met daarin een `<nav>` kunnen vinden. Onderaan de pagina is goed gebruik gemaakt van het `<footer>`-element. Daarnaast zie ik zo af en toe een `<section>`, maar voor de rest alleen maar `<div>`'s. Voor de searchbalk is een input `type="search"` gebruikt, samen met een button `type="submit"`. Wat wel opvalt is dat deze button `disabled` is, wat ik ook hoorde via de screen-reader.
+Aangezien nagenoeg alle content bestaat uit `<picture>`-elementen zie ik geen headings. Wel heb ik een `<header>` met daarin een `<nav>` kunnen vinden. Onderaan de pagina is goed gebruik gemaakt van het `<footer>`-element. Daarnaast zie ik zo af en toe een `<section>`, maar voor de rest alleen maar `<div>`'s. Voor de searchbalk is een input `type="search"` gebruikt, samen met een button `type="submit"`. Wat wel opvalt is dat deze button `disabled` is, wat ik ook hoorde via de screen-reader. Om de headings structuur te checken heb ik de Web Developer Chrome Extension gebruikt. Uit dit resultaat bleek de Kwantum website geen enkele heading te bevatten, wat ik al een beetje verwachtte.
 
 <img src="https://user-images.githubusercontent.com/112861614/198992293-613e724d-65f2-4537-8e1a-bcf3ac65a14e.png" width="800px">
