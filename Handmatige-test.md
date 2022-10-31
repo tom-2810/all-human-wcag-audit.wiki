@@ -1,6 +1,6 @@
 # Start with the keyboard
 
-In eerste instantie lijkt de keyboard navigatie door te tabben prima. De focus word duidelijk aangegeven door een border, of in de search bar een knipperende cursor. Helaas is het niet mogelijk om de navigatie items te openen, om gerichter te zoeken. Daarnaast kan ik niet inloggen, aangezien dit knopje word overgeslagen. Met slechts een keyboard is inloggen dus onmogelijk.
+In eerste instantie lijkt de keyboard navigatie door te tabben prima. De focus word duidelijk aangegeven door een border, of in de search bar een knipperende cursor. Helaas is het niet mogelijk om de navigatie items te openen, om gerichter te zoeken. Wanneer ik open enter druk opent de website de link. Daarnaast kan ik niet inloggen, aangezien dit knopje word overgeslagen. Met slechts een keyboard is inloggen dus onmogelijk.
 Eenmaal bij de reclame blokken aangekomen, verdwijnt de focus. Het is niet meer duidelijk welk item ik selecteer, daarnaast zijn het slechts img, in plaats van een button, a of paragraph. Alle informatie staat in een img.
 Onderaan de pagina is een soort van slideshow te vinden met inspiratie afbeeldingen. Deze hebben dan weer wel een border op focus en je kan door de slideshow navigeren. Daaronder zit een footer, hiervoor geldt hetzelfde. Daarentegen worden de social media linkjes eerst overgeslagen en gaat de tab volgorde naar beneden. Vervolgens gaat deze weer omhoog om de social media icons te selecteren. Hier is opzicht niks mis mee, maar is geen consistente aanpak, in vergelijking met de rest van de website.
 
