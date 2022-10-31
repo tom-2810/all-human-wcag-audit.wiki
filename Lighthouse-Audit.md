@@ -7,7 +7,7 @@ Accessibility score 57
 
 # Aandachtspunten Lighthouse score
 
-De search knop heeft geen toegankelijke naam. Hierdoor kunnen screen-readers niet weten wat deze knop doet. Daarnaast zullen ze het voorlezen als "button", wat natuurlijk niets zeggend is voor een gebruiker die de search knop minder goed of helemaal niet kan zien. Met tot het gevolg dat deze gebruiker geen gebruik kan maken van de zoekfunctie die Kwantum voor gebruikers zonder zicht beperking/betere contrast-verhoudingen wel kunnen gebruiken. Ook hoor staat 
+De search knop heeft geen toegankelijke naam. Hierdoor kunnen screen-readers niet weten wat deze knop doet. Daarnaast zullen ze het voorlezen als "button", wat natuurlijk niets zeggend is voor een gebruiker die de search knop minder goed of helemaal niet kan zien. Met tot het gevolg dat deze gebruiker geen gebruik kan maken van de zoekfunctie die Kwantum voor gebruikers zonder zicht beperking/betere contrast-verhoudingen wel beschikbaar stelt.
 
 Het logo binnen de navigatie balk heeft een alt attribute, waardoor de screen-reader "Kwantum" voorleest. Het Kwantum logo is bedoeld als homeknop en deze is dus handig voor het website breed navigeren.
 
