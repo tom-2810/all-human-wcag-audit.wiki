@@ -1,4 +1,3 @@
-# Website
 
 Ik heb gekozen om de website van [Kwantum](https://kwantum.nl/) te testen op Accessibility.
 
