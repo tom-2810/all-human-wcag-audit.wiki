@@ -1,11 +1,11 @@
-# Score
+# 💯 Score
 
 ![Kwantum-accessibility-score](https://user-images.githubusercontent.com/112861614/197744499-b7f9b262-b2a9-45fb-b411-ac6d723a62d0.png)
 
 Accessibility score 57
 
 
-# Aandachtspunten Lighthouse score
+# ❗ Aandachtspunten Lighthouse score
 
 De search knop heeft geen toegankelijke naam. Hierdoor kunnen screen-readers niet weten wat deze knop doet. Daarnaast zullen ze het voorlezen als "button", wat natuurlijk niets zeggend is voor een gebruiker die de search knop minder goed of helemaal niet kan zien. Met tot het gevolg dat deze gebruiker geen gebruik kan maken van de zoekfunctie die Kwantum voor gebruikers zonder zicht beperking/betere contrast-verhoudingen wel beschikbaar stelt.
 
